@@ -1,0 +1,21 @@
+# ===== Go =====
+/bin/
+/dist/
+*.exe
+*.test
+*.out
+
+# ===== IDE =====
+.idea/
+.vscode/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs & temp =====
+*.log
+
+# ===== Sample processed files =====
+sample_data/*.tsv
+!sample_data/.sample.tsv
